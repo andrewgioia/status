@@ -12,7 +12,7 @@
     "uptimeYear": "99.84%",
     "time": 579,
     "timeDay": 561,
-    "timeWeek": 597,
+    "timeWeek": 641,
     "timeMonth": 567,
     "timeYear": 573,
     "dailyMinutesDown": {
@@ -34,7 +34,7 @@
     "uptimeYear": "100.00%",
     "time": 464,
     "timeDay": 405,
-    "timeWeek": 356,
+    "timeWeek": 361,
     "timeMonth": 389,
     "timeYear": 425,
     "dailyMinutesDown": {}
@@ -52,7 +52,7 @@
     "uptimeYear": "100.00%",
     "time": 473,
     "timeDay": 493,
-    "timeWeek": 402,
+    "timeWeek": 400,
     "timeMonth": 427,
     "timeYear": 460,
     "dailyMinutesDown": {}
@@ -70,7 +70,7 @@
     "uptimeYear": "100.00%",
     "time": 658,
     "timeDay": 565,
-    "timeWeek": 559,
+    "timeWeek": 590,
     "timeMonth": 574,
     "timeYear": 641,
     "dailyMinutesDown": {}
@@ -80,17 +80,17 @@
     "url": "https://gioia.news",
     "icon": "https://raw.githubusercontent.com/LemmyNet/lemmy-ui/main/src/assets/icons/icon-96x96.png",
     "slug": "gioia-news",
-    "status": "down",
-    "uptime": "98.87%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "88.44%",
-    "uptimeMonth": "92.79%",
-    "uptimeYear": "96.71%",
-    "time": 2068,
-    "timeDay": 671,
-    "timeWeek": 851,
-    "timeMonth": 1457,
-    "timeYear": 2400,
+    "status": "up",
+    "uptime": "98.84%",
+    "uptimeDay": "75.38%",
+    "uptimeWeek": "84.93%",
+    "uptimeMonth": "91.98%",
+    "uptimeYear": "96.64%",
+    "time": 2103,
+    "timeDay": 11873,
+    "timeWeek": 3662,
+    "timeMonth": 2154,
+    "timeYear": 2437,
     "dailyMinutesDown": {
       "2026-04-12": 95,
       "2026-04-13": 118,
@@ -174,7 +174,7 @@
       "2026-12-16": 189,
       "2026-12-15": 439,
       "2026-12-17": 366,
-      "2026-12-19": 0
+      "2026-12-19": 355
     }
   },
   {
@@ -190,7 +190,7 @@
     "uptimeYear": "100.00%",
     "time": 302,
     "timeDay": 256,
-    "timeWeek": 309,
+    "timeWeek": 335,
     "timeMonth": 282,
     "timeYear": 301,
     "dailyMinutesDown": {}
