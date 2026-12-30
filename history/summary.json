@@ -72,7 +72,7 @@
     "timeDay": 448,
     "timeWeek": 789,
     "timeMonth": 599,
-    "timeYear": 640,
+    "timeYear": 639,
     "dailyMinutesDown": {}
   },
   {
@@ -80,17 +80,17 @@
     "url": "https://gioia.news",
     "icon": "https://raw.githubusercontent.com/LemmyNet/lemmy-ui/main/src/assets/icons/icon-96x96.png",
     "slug": "gioia-news",
-    "status": "down",
-    "uptime": "98.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "84.39%",
-    "uptimeMonth": "86.23%",
-    "uptimeYear": "96.26%",
-    "time": 2153,
-    "timeDay": 1370,
-    "timeWeek": 1533,
-    "timeMonth": 2158,
-    "timeYear": 2477,
+    "status": "up",
+    "uptime": "98.71%",
+    "uptimeDay": "82.10%",
+    "uptimeWeek": "81.84%",
+    "uptimeMonth": "85.65%",
+    "uptimeYear": "96.21%",
+    "time": 2152,
+    "timeDay": 916,
+    "timeWeek": 1444,
+    "timeMonth": 2113,
+    "timeYear": 2480,
     "dailyMinutesDown": {
       "2026-04-20": 220,
       "2026-04-19": 2,
@@ -175,7 +175,8 @@
       "2026-12-24": 504,
       "2026-12-25": 673,
       "2026-12-27": 395,
-      "2026-12-29": 0
+      "2026-12-30": 175,
+      "2026-12-29": 83
     }
   },
   {
@@ -184,7 +185,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.gioia.cloud.ico",
     "slug": "gioia-git",
     "status": "up",
-    "uptime": "99.95%",
+    "uptime": "99.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
